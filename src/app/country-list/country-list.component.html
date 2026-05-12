@@ -1,0 +1,15 @@
+<div class="grid">
+  <app-modal class="modal" (onCloseEvent)="closeModal($event)" #win *ngIf="isOpen" [content]='modal'></app-modal>
+
+<div class="main" > 
+    <input #input type="text">    
+    
+    <div class="wrapper-div" >
+      <div clickAbleDiv (selctedItemEvent)="selectedCountry($event)" class="item" *ngFor="let c of countries">
+        <span>{{c}}</span>
+    </div>
+    </div>   
+    
+</div>
+</div>
+   
